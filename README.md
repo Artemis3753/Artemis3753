@@ -26,15 +26,21 @@ allowlist, and a repeat send is refused as a duplicate.
 
 <sub>The morning reminder email, from sample data. The shipped email is in Korean.</sub>
 
-**[FarmDelve](https://github.com/Artemis3753/farmdelve)**
+**[FarmDelve](https://github.com/Artemis3753/farmdelve)** ([play it](https://d3vo9j7lhnrych.cloudfront.net) · [devlog](https://github.com/Artemis3753/farmdelve#-devlog-1-november-2026))
 
-A single-player farming and gear-upgrade game on Node, Express and PostgreSQL.
-Every write runs in one transaction with row locks taken in one fixed order, to
-avoid double-spends and deadlocks. In development.
+A single-player farming and gear-upgrade game with a timed dungeon, on React,
+Express and PostgreSQL. Every write runs in one transaction with row locks
+taken in one fixed order, to avoid double-spends and deadlocks. Guests get
+their own save without signing up, and a leaderboard ranks the fastest
+dungeon clears. I typed the Docker setup and the GitHub Actions CI myself and
+deployed it myself to AWS: one EC2 instance behind CloudFront for HTTPS, with
+the security group open only to CloudFront. Claude Code converted the server
+to strict TypeScript under my direction. In development.
 
 ## How I work with Claude Code
 
 - **Project rules:** [CLAUDE.md in Minecraft Server Companion](https://github.com/Artemis3753/minecraft-companion-Jihwan#how-i-work-with-claude-code): no credentials in the repo, destructive actions confirmed, no whole features unprompted.
+- **Design decisions:** [CLAUDE.md in FarmDelve](https://github.com/Artemis3753/farmdelve/blob/main/CLAUDE.md): before offering options on a combat or stat decision, Claude Code looks up how WoW and Fellowship solved it and puts the comparison into the options.
 - **Routine instructions and their limits:** [transis/PROMPT.md](https://github.com/Artemis3753/trendportal-newsletter/blob/main/transis/PROMPT.md) and [docs/TRANSIS.md](https://github.com/Artemis3753/trendportal-newsletter/blob/main/docs/TRANSIS.md), which list what code enforces and what rests only on the instructions.
 - No hooks or custom commands.
 
