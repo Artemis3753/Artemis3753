@@ -70,7 +70,10 @@ ask for a second confirmation.
 
 ## How I work with Claude Code
 
-- **Tests:** in FarmDelve, Claude Code writes the tests. I approved most case lists before they were written, and [docs/test-plan.md](https://github.com/Artemis3753/farmdelve/blob/main/docs/test-plan.md) marks what I have not reviewed. A ruleset blocks merging until CI passes.
+- **Tests:** Claude Code writes them, and CI runs them on every pull request.
+  - FarmDelve: I approved most case lists before the tests were written, and [docs/test-plan.md](https://github.com/Artemis3753/farmdelve/blob/main/docs/test-plan.md) marks what I have not reviewed. A ruleset blocks merging until CI passes.
+  - Trend Portal: [143 tests](https://github.com/Artemis3753/trendportal-newsletter/tree/main/tests) in Python, PHP and Node, from case lists I approved, with outside services faked. Four bugs they found are [recorded as expected failures](https://github.com/Artemis3753/trendportal-newsletter#known-gaps) and not yet fixed.
+  - Minecraft Server Companion: [13 tests](https://github.com/Artemis3753/minecraft-companion-Jihwan#tests) on the login protection; I approved the behaviour. RCON reply parsing and the screens are not tested.
 - **Design decisions:** [CLAUDE.md in FarmDelve](https://github.com/Artemis3753/farmdelve/blob/main/CLAUDE.md): before offering options on a combat or stat decision, Claude Code looks up how WoW and Fellowship solved it and puts the comparison into the options.
 - **Client work:** the requirements and decisions for Trend Portal are mine, and I check the results by hand on a phone and a desktop.
 - **Routine instructions and their limits:** [transis/PROMPT.md](https://github.com/Artemis3753/trendportal-newsletter/blob/main/transis/PROMPT.md) and [docs/TRANSIS.md](https://github.com/Artemis3753/trendportal-newsletter/blob/main/docs/TRANSIS.md), which list what code enforces and what rests only on the instructions.
