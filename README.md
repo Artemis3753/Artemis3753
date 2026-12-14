@@ -28,14 +28,13 @@ trend feed and card-news drafts; reminder mail goes through a script that refuse
 any address off an allowlist and sends each id once.
 [How it is built](https://github.com/Artemis3753/trendportal-newsletter/blob/main/docs/TRANSIS.md)
 
-<a href="https://trendportal.kr">
-  <img src="images/trendportal-home.png" width="500" align="top" alt="The Trend Portal home page: the latest weekly roundup, interview and news cards, in Korean.">
-</a>
-<a href="https://github.com/Artemis3753/trendportal-newsletter/blob/main/docs/TRANSIS.md">
-  <img src="https://raw.githubusercontent.com/Artemis3753/trendportal-newsletter/main/docs/img/transis-schedule-email.png" width="320" align="top" alt="The Transis morning reminder email, built from sample appointments. UI text translated from Korean.">
-</a>
+<table>
+<tr><td align="center" valign="top" colspan="3"><a href="https://trendportal.kr"><img src="images/trendportal-home.png" width="600" alt="The Trend Portal home page on a desktop, in Korean."></a><br><sub>Home page, desktop</sub></td></tr>
+<tr><td align="center" valign="top"><a href="https://trendportal.kr"><img src="https://raw.githubusercontent.com/Artemis3753/trendportal-newsletter/main/docs/img/site/phone-home.jpg" width="150" alt="The home page on a phone."></a><br><sub>Home, phone</sub></td><td align="center" valign="top"><a href="https://trendportal.kr"><img src="https://raw.githubusercontent.com/Artemis3753/trendportal-newsletter/main/docs/img/site/phone-post.jpg" width="150" alt="The top of a post on a phone."></a><br><sub>A post</sub></td><td align="center" valign="top"><a href="https://trendportal.kr"><img src="https://raw.githubusercontent.com/Artemis3753/trendportal-newsletter/main/docs/img/site/phone-board.jpg" width="150" alt="The reader tip board on a phone."></a><br><sub>Reader tips</sub></td></tr>
+<tr><td align="center" valign="top"><a href="https://github.com/Artemis3753/trendportal-newsletter/blob/main/docs/TRANSIS.md"><img src="https://raw.githubusercontent.com/Artemis3753/trendportal-newsletter/main/docs/img/transis-schedule-email.png" width="184" alt="The morning reminder email, built from sample appointments. UI text translated from Korean."></a><br><sub>Schedule email</sub></td><td align="center" valign="top"><a href="https://github.com/Artemis3753/trendportal-newsletter#correspondent-tab"><img src="https://raw.githubusercontent.com/Artemis3753/trendportal-newsletter/main/docs/img/transis-feed.jpg" width="243" alt="The trend feed in the admin. UI text translated from Korean, thumbnails blurred."></a><br><sub>Trend feed</sub></td><td align="center" valign="top"><a href="https://github.com/Artemis3753/trendportal-newsletter#figma-plugins"><img src="https://raw.githubusercontent.com/Artemis3753/trendportal-newsletter/main/docs/img/figma/cardnews-assistant.jpg" width="249" alt="The Figma card-news assistant after packing a set of cards into a zip."></a><br><sub>Card-news export</sub></td></tr>
+</table>
 
-<sub>Left: the live home page. Right: the morning reminder email, from sample data with the UI translated (the shipped email is in Korean).</sub>
+<sub>Schedule email and trend feed are shown with the UI translated from Korean; the email uses sample data.</sub>
 
 **[Minecraft Server Companion](https://github.com/Artemis3753/minecraft-companion-Jihwan)** ([demo video](https://youtu.be/STs8S6lfzRQ))
 
