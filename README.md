@@ -13,11 +13,15 @@ in one fixed order, to avoid double-spends and deadlocks. Playable now on AWS
 Docker setup and GitHub Actions workflow and deployed it myself, and Claude Code
 converted the server to strict TypeScript under my direction.
 
+<a href="https://farmdelve.fyi"><img src="https://raw.githubusercontent.com/Artemis3753/farmdelve/main/docs/images/village.png" width="600" alt="The FarmDelve village with the greenhouse, smithy, shelter and dungeon entrance"></a>
+
 <a href="https://farmdelve.fyi"><img src="https://github.com/user-attachments/assets/5a7719c7-7165-47e1-b80f-6904b697e060" width="270" alt="Harvesting a crop"></a>
 <a href="https://farmdelve.fyi"><img src="https://github.com/user-attachments/assets/1741f8ef-ba9d-4a4d-a6b8-3a1f67b03e86" width="270" alt="Upgrading gear at the smithy"></a>
 <a href="https://farmdelve.fyi"><img src="https://github.com/user-attachments/assets/5ab48f2d-e067-4040-8fd6-36dc939bd19c" width="270" alt="Fighting the boss"></a>
 
-<sub>Harvesting, upgrading and the boss fight, recorded in the game.</sub>
+<a href="https://farmdelve.fyi"><img src="https://raw.githubusercontent.com/Artemis3753/farmdelve/main/docs/images/dungeon.png" width="600" alt="A tier 5 dungeon fight with the run timer, skill bar and damage meter"></a>
+
+<sub>The village; harvesting, upgrading and the boss fight, recorded in the game; a tier 5 run with its damage meter.</sub>
 
 **[Trend Portal](https://github.com/Artemis3753/trendportal-newsletter#automation-with-claude-code)** ([live site](https://trendportal.kr))
 
