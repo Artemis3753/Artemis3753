@@ -13,9 +13,11 @@ in one fixed order, to avoid double-spends and deadlocks. Playable now on AWS
 Docker setup and GitHub Actions workflow and deployed it myself, and Claude Code
 converted the server to strict TypeScript under my direction.
 
-<a href="https://farmdelve.fyi">
-  <img src="images/farmdelve-thumbnail.png" width="420" alt="FarmDelve, a farming and dungeon RPG: the village with the dungeon entrance and shelter. Built with React, Express, TypeScript, PostgreSQL, Docker and AWS.">
-</a>
+<a href="https://farmdelve.fyi"><img src="https://github.com/user-attachments/assets/5a7719c7-7165-47e1-b80f-6904b697e060" width="270" alt="Harvesting a crop"></a>
+<a href="https://farmdelve.fyi"><img src="https://github.com/user-attachments/assets/1741f8ef-ba9d-4a4d-a6b8-3a1f67b03e86" width="270" alt="Upgrading gear at the smithy"></a>
+<a href="https://farmdelve.fyi"><img src="https://github.com/user-attachments/assets/5ab48f2d-e067-4040-8fd6-36dc939bd19c" width="270" alt="Fighting the boss"></a>
+
+<sub>Harvesting, upgrading and the boss fight, recorded in the game.</sub>
 
 **[Trend Portal](https://github.com/Artemis3753/trendportal-newsletter#automation-with-claude-code)** ([live site](https://trendportal.kr))
 
