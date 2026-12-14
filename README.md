@@ -13,6 +13,10 @@ in one fixed order, to avoid double-spends and deadlocks. Playable now on AWS
 Docker setup and GitHub Actions workflow and deployed it myself, and Claude Code
 converted the server to strict TypeScript under my direction.
 
+<a href="https://farmdelve.fyi">
+  <img src="images/farmdelve-thumbnail.png" width="420" alt="FarmDelve, a farming and dungeon RPG: the village with the dungeon entrance and shelter. Built with React, Express, TypeScript, PostgreSQL, Docker and AWS.">
+</a>
+
 **[Trend Portal](https://github.com/Artemis3753/trendportal-newsletter#automation-with-claude-code)** ([live site](https://trendportal.kr))
 
 A site and weekly newsletter that let a client's two-person trend magazine reach
