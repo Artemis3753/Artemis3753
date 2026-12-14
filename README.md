@@ -26,11 +26,14 @@ trend feed and card-news drafts; reminder mail goes through a script that refuse
 any address off an allowlist and sends each id once.
 [How it is built](https://github.com/Artemis3753/trendportal-newsletter/blob/main/docs/TRANSIS.md)
 
+<a href="https://trendportal.kr">
+  <img src="images/trendportal-home.png" width="500" align="top" alt="The Trend Portal home page: the latest weekly roundup, interview and news cards, in Korean.">
+</a>
 <a href="https://github.com/Artemis3753/trendportal-newsletter/blob/main/docs/TRANSIS.md">
-  <img src="https://raw.githubusercontent.com/Artemis3753/trendportal-newsletter/main/docs/img/transis-schedule-email.png" width="420" alt="The Transis morning reminder email, built from sample appointments. UI text translated from Korean.">
+  <img src="https://raw.githubusercontent.com/Artemis3753/trendportal-newsletter/main/docs/img/transis-schedule-email.png" width="320" align="top" alt="The Transis morning reminder email, built from sample appointments. UI text translated from Korean.">
 </a>
 
-<sub>The morning reminder email, from sample data. The shipped email is in Korean.</sub>
+<sub>Left: the live home page. Right: the morning reminder email, from sample data with the UI translated (the shipped email is in Korean).</sub>
 
 **[Minecraft Server Companion](https://github.com/Artemis3753/minecraft-companion-Jihwan)** ([demo video](https://youtu.be/STs8S6lfzRQ))
 
@@ -38,6 +41,10 @@ A React + Express dashboard for running a Minecraft server without sitting at it
 PC. RCON reports every failure as a success reply, so the API translates replies
 into 404 and 409. Changes need a token, and the stop button and whitelist removal
 ask for a second confirmation.
+
+<a href="https://youtu.be/STs8S6lfzRQ">
+  <img src="images/minecraft-thumbnail.png" width="420" alt="Minecraft Server Companion dashboard asking to confirm before stopping the server. Opens the demo video.">
+</a>
 
 ## How I work with Claude Code
 
