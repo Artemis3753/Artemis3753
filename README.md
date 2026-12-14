@@ -1,6 +1,6 @@
 # Jihwan Oh
 
-Junior full-stack developer who automates real workflows with Claude Code, shipping a live site and editor tooling for a 70K-follower magazine.
+Junior full-stack developer who automates real workflows with Claude Code, shipping a live site and editor tooling for a 75K-follower magazine.
 
 ## Work
 
