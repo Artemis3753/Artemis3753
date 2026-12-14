@@ -13,15 +13,18 @@ in one fixed order, to avoid double-spends and deadlocks. Playable now on AWS
 Docker setup and GitHub Actions workflow and deployed it myself, and Claude Code
 converted the server to strict TypeScript under my direction.
 
-<a href="https://farmdelve.fyi"><img src="https://raw.githubusercontent.com/Artemis3753/farmdelve/main/docs/images/village.png" width="600" alt="The FarmDelve village with the greenhouse, smithy, shelter and dungeon entrance"></a>
+<p>
+<a href="https://farmdelve.fyi"><img src="https://raw.githubusercontent.com/Artemis3753/farmdelve/main/docs/images/village.png" width="49%" alt="The FarmDelve village with the greenhouse, smithy, shelter and dungeon entrance"></a>
+<a href="https://farmdelve.fyi"><img src="https://raw.githubusercontent.com/Artemis3753/farmdelve/main/docs/images/dungeon.png" width="49%" alt="A tier 5 dungeon fight with the run timer, skill bar and damage meter"></a>
+</p>
 
-<a href="https://farmdelve.fyi"><img src="https://github.com/user-attachments/assets/5a7719c7-7165-47e1-b80f-6904b697e060" width="270" alt="Harvesting a crop"></a>
-<a href="https://farmdelve.fyi"><img src="https://github.com/user-attachments/assets/1741f8ef-ba9d-4a4d-a6b8-3a1f67b03e86" width="270" alt="Upgrading gear at the smithy"></a>
-<a href="https://farmdelve.fyi"><img src="https://github.com/user-attachments/assets/5ab48f2d-e067-4040-8fd6-36dc939bd19c" width="270" alt="Fighting the boss"></a>
+<p>
+<a href="https://farmdelve.fyi"><img src="https://github.com/user-attachments/assets/5a7719c7-7165-47e1-b80f-6904b697e060" width="32.5%" alt="Harvesting a crop"></a>
+<a href="https://farmdelve.fyi"><img src="https://github.com/user-attachments/assets/1741f8ef-ba9d-4a4d-a6b8-3a1f67b03e86" width="32.5%" alt="Upgrading gear at the smithy"></a>
+<a href="https://farmdelve.fyi"><img src="https://github.com/user-attachments/assets/5ab48f2d-e067-4040-8fd6-36dc939bd19c" width="32.5%" alt="Fighting the boss"></a>
+</p>
 
-<a href="https://farmdelve.fyi"><img src="https://raw.githubusercontent.com/Artemis3753/farmdelve/main/docs/images/dungeon.png" width="600" alt="A tier 5 dungeon fight with the run timer, skill bar and damage meter"></a>
-
-<sub>The village; harvesting, upgrading and the boss fight, recorded in the game; a tier 5 run with its damage meter.</sub>
+<sub>The village and a tier 5 run with its damage meter; below, harvesting, upgrading and the boss fight, recorded in the game.</sub>
 
 **[Trend Portal](https://github.com/Artemis3753/trendportal-newsletter#automation-with-claude-code)** ([live site](https://trendportal.kr))
 
@@ -32,15 +35,27 @@ trend feed and card-news drafts; reminder mail goes through a script that refuse
 any address off an allowlist and sends each id once.
 [How it is built](https://github.com/Artemis3753/trendportal-newsletter/blob/main/docs/TRANSIS.md)
 
-<table>
-<tr><td align="center" valign="top" colspan="3"><a href="https://trendportal.kr"><img src="images/trendportal-home.png" width="600" alt="The Trend Portal home page on a desktop, in Korean."></a><br><sub>Home page, desktop</sub></td></tr>
-<tr><td align="center" valign="top" colspan="3"><a href="https://trendportal.kr"><img src="images/trendportal-cardnews.jpg" width="600" alt="The card-news list on the desktop home page, with a search box, category filters and six cards, in Korean."></a><br><sub>Card-news list, desktop</sub></td></tr>
-<tr><td align="center" valign="top"><a href="https://trendportal.kr"><img src="https://raw.githubusercontent.com/Artemis3753/trendportal-newsletter/main/docs/img/site/phone-home.jpg" width="150" alt="The home page on a phone."></a><br><sub>Home, phone</sub></td><td align="center" valign="top"><a href="https://trendportal.kr"><img src="https://raw.githubusercontent.com/Artemis3753/trendportal-newsletter/main/docs/img/site/phone-post.jpg" width="150" alt="The top of a post on a phone."></a><br><sub>A post</sub></td><td align="center" valign="top"><a href="https://trendportal.kr"><img src="https://raw.githubusercontent.com/Artemis3753/trendportal-newsletter/main/docs/img/site/phone-board.jpg" width="150" alt="The reader tip board on a phone."></a><br><sub>Reader tips</sub></td></tr>
-<tr><td align="center" valign="top"><a href="https://github.com/Artemis3753/trendportal-newsletter/blob/main/docs/TRANSIS.md"><img src="https://raw.githubusercontent.com/Artemis3753/trendportal-newsletter/main/docs/img/transis-schedule-email.png" width="184" alt="The morning reminder email, built from sample appointments. UI text translated from Korean."></a><br><sub>Schedule email</sub></td><td align="center" valign="top"><a href="https://github.com/Artemis3753/trendportal-newsletter#correspondent-tab"><img src="https://raw.githubusercontent.com/Artemis3753/trendportal-newsletter/main/docs/img/transis-feed.jpg" width="243" alt="The trend feed in the admin. UI text translated from Korean, thumbnails blurred."></a><br><sub>Trend feed</sub></td><td align="center" valign="top"><a href="https://github.com/Artemis3753/trendportal-newsletter#figma-plugins"><img src="https://raw.githubusercontent.com/Artemis3753/trendportal-newsletter/main/docs/img/figma/cardnews-assistant.jpg" width="249" alt="The Figma card-news assistant after packing a set of cards into a zip."></a><br><sub>Card-news export</sub></td></tr>
-<tr><td align="center" valign="top" colspan="3"><a href="https://github.com/Artemis3753/trendportal-newsletter#card-news-helper-tab"><img src="https://raw.githubusercontent.com/Artemis3753/trendportal-newsletter/main/docs/img/transis-order-form.jpg" width="600" alt="The card-news helper tab in wp-admin with an empty order form. UI text translated from Korean."></a><br><sub>Card-news helper tab, wp-admin</sub></td></tr>
-</table>
+<p>
+<a href="https://trendportal.kr"><img src="images/trendportal-home.png" width="49%" alt="The Trend Portal home page on a desktop, in Korean."></a>
+<a href="https://trendportal.kr"><img src="images/trendportal-phones.jpg" width="49%" alt="The home page, a post and the reader tip board on a phone, in Korean."></a>
+</p>
 
-<sub>The schedule email, trend feed and helper tab are shown with the UI translated from Korean; the email uses sample data.</sub>
+<sub>Home page on a desktop; home, a post and reader tips on a phone.</sub>
+
+<p>
+<a href="https://trendportal.kr"><img src="images/trendportal-cardnews-list.jpg" width="49%" alt="The card-news list on the desktop home page, with a search box, category filters and six cards, in Korean."></a>
+<a href="https://github.com/Artemis3753/trendportal-newsletter#card-news-helper-tab"><img src="images/trendportal-helper-tab.jpg" width="49%" alt="The card-news helper tab in wp-admin with an empty order form. UI text translated from Korean."></a>
+</p>
+
+<sub>Card-news list on the site; the card-news helper tab in wp-admin.</sub>
+
+<p>
+<a href="https://github.com/Artemis3753/trendportal-newsletter/blob/main/docs/TRANSIS.md"><img src="images/transis-email.jpg" width="32.5%" alt="The morning reminder email, built from sample appointments. UI text translated from Korean."></a>
+<a href="https://github.com/Artemis3753/trendportal-newsletter#correspondent-tab"><img src="images/transis-feed.jpg" width="32.5%" alt="The trend feed in the admin. UI text translated from Korean, thumbnails blurred."></a>
+<a href="https://github.com/Artemis3753/trendportal-newsletter#figma-plugins"><img src="images/figma-export.jpg" width="32.5%" alt="The Figma card-news assistant after packing a set of cards into a zip."></a>
+</p>
+
+<sub>Schedule email, trend feed and card-news export. The email, feed and helper tab are shown with the UI translated from Korean; the email uses sample data.</sub>
 
 **[Minecraft Server Companion](https://github.com/Artemis3753/minecraft-companion-Jihwan)** ([demo video](https://youtu.be/STs8S6lfzRQ))
 
@@ -50,7 +65,7 @@ into 404 and 409. Changes need a token, and the stop button and whitelist remova
 ask for a second confirmation.
 
 <a href="https://youtu.be/STs8S6lfzRQ">
-  <img src="images/minecraft-thumbnail.png" width="420" alt="Minecraft Server Companion dashboard asking to confirm before stopping the server. Opens the demo video.">
+  <img src="images/minecraft-thumbnail.png" width="49%" alt="Minecraft Server Companion dashboard asking to confirm before stopping the server. Opens the demo video.">
 </a>
 
 ## How I work with Claude Code
